@@ -30,7 +30,6 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abhishek2007chakraborty&show_icons=true&locale=en" alt="abhishek2007chakraborty" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abhishek2007chakraborty&" alt="abhishek2007chakraborty" /></p>
-## Hi there 👋
 
 <!--
 **abhishek2007chakraborty/abhishek2007chakraborty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
